@@ -126,6 +126,7 @@ dependencies = [
  "serde_json",
  "sha3",
  "sqlx",
+ "tempfile",
  "thiserror",
  "tokio",
  "tokio-test",
