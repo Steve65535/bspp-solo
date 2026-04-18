@@ -1,0 +1,28 @@
+# Binaries
+bin/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Git
+.git/
+
+# Workspace
+documents/workspace/
+
+# Tools
+.gemini/
+.agent/
+brain/
+analysis_report.md
+implementation_plan.md
+task.md
+walkthrough.md
+AGENTS.md
+CLAUDE.md

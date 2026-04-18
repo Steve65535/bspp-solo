@@ -1,0 +1,112 @@
+[
+    {
+        "inputs": [
+            {
+                "components": [
+                    {
+                        "name": "target",
+                        "type": "address"
+                    },
+                    {
+                        "name": "callData",
+                        "type": "bytes"
+                    }
+                ],
+                "name": "calls",
+                "type": "tuple[]"
+            }
+        ],
+        "name": "aggregate",
+        "outputs": [
+            {
+                "name": "blockNumber",
+                "type": "uint256"
+            },
+            {
+                "name": "returnData",
+                "type": "bytes[]"
+            }
+        ],
+        "type": "function"
+    },
+    {
+        "inputs": [
+            {
+                "name": "requireSuccess",
+                "type": "bool"
+            },
+            {
+                "components": [
+                    {
+                        "name": "target",
+                        "type": "address"
+                    },
+                    {
+                        "name": "callData",
+                        "type": "bytes"
+                    }
+                ],
+                "name": "calls",
+                "type": "tuple[]"
+            }
+        ],
+        "name": "tryAggregate",
+        "outputs": [
+            {
+                "components": [
+                    {
+                        "name": "success",
+                        "type": "bool"
+                    },
+                    {
+                        "name": "returnData",
+                        "type": "bytes"
+                    }
+                ],
+                "name": "returnData",
+                "type": "tuple[]"
+            }
+        ],
+        "type": "function"
+    },
+    {
+        "inputs": [
+            {
+                "components": [
+                    {
+                        "name": "target",
+                        "type": "address"
+                    },
+                    {
+                        "name": "allowFailure",
+                        "type": "bool"
+                    },
+                    {
+                        "name": "callData",
+                        "type": "bytes"
+                    }
+                ],
+                "name": "calls",
+                "type": "tuple[]"
+            }
+        ],
+        "name": "aggregate3",
+        "outputs": [
+            {
+                "components": [
+                    {
+                        "name": "success",
+                        "type": "bool"
+                    },
+                    {
+                        "name": "returnData",
+                        "type": "bytes"
+                    }
+                ],
+                "name": "returnData",
+                "type": "tuple[]"
+            }
+        ],
+        "type": "function"
+    }
+]

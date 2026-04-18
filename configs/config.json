@@ -1,0 +1,11 @@
+{
+    "rpc_url": "https://rpc.ankr.com/eth/d80b417a6a002d651ee63d86aebf2f5691f4cb6684f89b52d2301fb2b4a08f14",
+    "db_dsn": "postgres://bspp:bspp@localhost:5432/bspp?sslmode=disable",
+    "start_block": 24066601,
+    "worker_count": 4,
+    "batch_size": 10,
+    "mode": "all",
+    "filter_addresses": [],
+    "filter_contracts": [],
+    "filter_selectors": []
+}
